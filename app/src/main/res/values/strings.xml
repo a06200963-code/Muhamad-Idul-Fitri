@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Kabar Linggau</string>
+    <string name="app_subtitle">Lubuklinggau • Sebiduk Semare</string>
+    <string name="nav_beranda">Berita</string>
+    <string name="nav_jelajah">Jelajah</string>
+    <string name="nav_tersimpan">Tersimpan</string>
+    <string name="action_refresh">Perbarui berita</string>
+    <string name="action_toggle_theme">Ubah tema tampilan</string>
+    <string name="action_bookmark_add">Simpan berita</string>
+    <string name="action_bookmark_remove">Hapus dari tersimpan</string>
+    <string name="action_share">Bagikan berita</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_open_web">Baca di Sumber Asli</string>
+    <string name="action_open_browser">Buka di Browser</string>
+    <string name="action_text_size">Ukuran huruf</string>
+    <string name="action_retry">Coba Lagi</string>
+    <string name="action_clear_search">Hapus pencarian</string>
+    <string name="hero_badge_terkini">KABAR UTAMA</string>
+    <string name="section_latest_news">Berita Terbaru</string>
+    <string name="section_trending_topics">Topik Populer Linggau</string>
+    <string name="section_search_results">Hasil Pencarian</string>
+    <string name="search_placeholder">Cari kabar Lubuklinggau, Bukit Sulap…</string>
+    <string name="empty_search_title">Jelajahi Kabar Linggau</string>
+    <string name="empty_search_desc">Ketik kata kunci atau pilih topik populer seputar Lubuklinggau, Musi Rawas, dan Muratara.</string>
+    <string name="empty_results_title">Berita tidak ditemukan</string>
+    <string name="empty_results_desc">Coba kata kunci lain atau periksa koneksi internet Anda.</string>
+    <string name="empty_bookmarks_title">Belum Ada Berita Tersimpan</string>
+    <string name="empty_bookmarks_desc">Ketuk ikon simpan pada berita yang ingin Anda baca kembali secara offline kapan saja.</string>
+    <string name="error_load_title">Gagal Memuat Kabar</string>
+    <string name="error_load_desc">Pastikan perangkat terhubung ke internet lalu ketuk Coba Lagi.</string>
+    <string name="offline_banner">Mode Offline • Menampilkan berita tersimpan di perangkat</string>
+    <string name="cd_hero_banner">Ilustrasi Bukit Sulap Lubuklinggau</string>
+    <string name="cd_article_image">Foto ilustrasi berita</string>
+    <string name="cd_empty_bookmarks">Ilustrasi berita tersimpan kosong</string>
+    <string name="reader_loading_full">Memuat ringkasan lengkap dari sumber…</string>
+    <string name="reader_fallback_notice">Ringkasan berita dari RSS. Ketuk tombol di bawah untuk membaca artikel lengkap langsung dari portal media asal.</string>
+</resources>
